@@ -24,7 +24,7 @@ async function fetchModelSlugs(): Promise<string[]> {
   const html = await fetchText(MODELS_PAGE);
   return [
     ...new Set(
-      [...html.matchAll(/href="\/models\/([\w/.-]+)"/g)].map((m) => m[1]),
+      [...html.matchAll(/href="\/models\/([\w/.-]+)"/g)]   .map((m) => m[1].replace(/\/+$/, ""))   .filter((slug) =>     slug.split("/").every(       (part) => part && part !== "." && part !== ".."     )   ),
     ),
   ];
 }
@@ -143,6 +143,7 @@ async function main() {
     // Use the part after the last "/" as the model name
     const parts = m.slug.split("/");
     const shortName = parts[parts.length - 1];
+    if (!shortName.trim()) continue;
 
     const entry: ModelEntry = {
       id: m.slug,

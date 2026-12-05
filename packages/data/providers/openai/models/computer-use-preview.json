@@ -3,9 +3,9 @@
   "name": "computer-use-preview",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-09-24",
-  "description": "The computer-use-preview model is a specialized model for the computer use  tool. It is trained to understand and execute computer tasks. See the computer use guide for more information. This model is only usable in the  Responses API.",
-  "status": "deprecated",
+  "last_updated": "2026-12-05",
+  "description": "Status: Shut down",
+  "status": "active",
   "knowledge_cutoff": "2023-10",
   "context_window": 8192,
   "max_output_tokens": 1024,
@@ -51,8 +51,8 @@
   "snapshots": ["computer-use-preview-2025-03-11"],
   "_generated": {
     "name": "ce22af69",
-    "description": "37e07055",
-    "status": "2e2f74dc",
+    "description": "9aaf237e",
+    "status": "379ac110",
     "knowledge_cutoff": "ffb42dbe",
     "context_window": "77441296",
     "max_output_tokens": "021bbc7e",
@@ -71,9 +71,7 @@
     "tools": "f0c1dc7e",
     "release_date": "53813ccd",
     "model_type": "d669f408",
-    "deprecation_date": "c48b287d",
-    "retirement_date": "26fc75d3",
-    "successor": "d5215155"
+    "retirement_date": "26fc75d3"
   },
   "license": "proprietary",
   "page_url": "https://developers.openai.com/api/docs/models/computer-use-preview",
@@ -81,7 +79,5 @@
   "tools": ["function_calling"],
   "release_date": "2025-03-11",
   "model_type": "chat",
-  "deprecation_date": "2026-04-22",
-  "retirement_date": "2026-07-23",
-  "successor": "gpt-5.6-terra"
+  "retirement_date": "2026-07-23"
 }

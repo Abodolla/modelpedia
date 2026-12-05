@@ -1,0 +1,16 @@
+{
+  "id": "assemblyai/universal-2",
+  "name": "universal-2",
+  "created_by": "assemblyai",
+  "source": "official",
+  "model_type": "transcription",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "af19269f",
+    "model_type": "5e12d29a",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-05"
+}

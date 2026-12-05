@@ -3,10 +3,10 @@
   "name": "GPT-4o Mini Audio",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-05",
   "family": "gpt-4o",
-  "description": "This is a preview release of the smaller GPT-4o Audio Mini model. It's designed to input audio or create audio outputs via the REST API.",
-  "status": "deprecated",
+  "description": "Status: Shut down",
+  "status": "active",
   "knowledge_cutoff": "2023-10",
   "context_window": 128000,
   "max_output_tokens": 16384,
@@ -61,8 +61,8 @@
   "_generated": {
     "name": "da00d441",
     "family": "15249632",
-    "description": "8d90eb2d",
-    "status": "2e2f74dc",
+    "description": "9aaf237e",
+    "status": "379ac110",
     "knowledge_cutoff": "ffb42dbe",
     "context_window": "34434798",
     "max_output_tokens": "c76fe1d8",
@@ -79,15 +79,11 @@
     "page_url": "f41a57da",
     "open_weight": "68934a3e",
     "release_date": "4a83ff32",
-    "deprecation_date": "792c58a8",
-    "retirement_date": "d465a48a",
-    "successor": "d79ec081"
+    "retirement_date": "d465a48a"
   },
   "license": "proprietary",
   "page_url": "https://developers.openai.com/api/docs/models/gpt-4o-mini-audio-preview",
   "open_weight": false,
   "release_date": "2024-12-17",
-  "deprecation_date": "2025-09-15",
-  "retirement_date": "2026-05-07",
-  "successor": "gpt-audio-mini"
+  "retirement_date": "2026-05-07"
 }

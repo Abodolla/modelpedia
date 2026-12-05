@@ -13,11 +13,11 @@
     "page_url": "d3fe55f4",
     "model_type": "4d1b75ca",
     "capabilities": "0fa77dc6",
-    "pricing": "151f8e2b"
+    "pricing": "a89bb11d"
   },
-  "last_updated": "2026-10-05",
+  "last_updated": "2026-12-05",
   "pricing": {
-    "input": 0.1391,
+    "input": 0.195,
     "output": 0.16
   }
 }

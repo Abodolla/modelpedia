@@ -1,16 +1,16 @@
 {
   "id": "gpt-image-1.5",
-  "name": "GPT-Image-1.5",
+  "name": "GPT Image 1.5",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-09-29",
+  "last_updated": "2026-12-05",
   "family": "gpt-image-1.5",
-  "description": "GPT Image 1.5 is our previous image generation model, with better instruction following and adherence to prompts. Learn more in our GPT Image 1.5 usage guide.",
-  "status": "deprecated",
+  "description": "Status: Shut down",
+  "status": "active",
   "model_type": "image",
   "performance": 4,
   "speed": 3,
-  "tagline": "Our previous image generation model",
+  "tagline": "Retired image generation model",
   "modalities": {
     "input": ["text", "image"],
     "output": ["image", "text"]
@@ -76,14 +76,14 @@
   "endpoints": ["batch", "image_generation", "image_edit"],
   "snapshots": ["gpt-image-1.5-2025-12-16"],
   "_generated": {
-    "name": "a69701f6",
+    "name": "d847880f",
     "family": "864c34a6",
-    "description": "b5a65b67",
-    "status": "2e2f74dc",
+    "description": "9aaf237e",
+    "status": "379ac110",
     "model_type": "db8857fe",
     "performance": "a87ff679",
     "speed": "eccbc87e",
-    "tagline": "804cd982",
+    "tagline": "9721259c",
     "modalities": "996cb582",
     "pricing": "2ac704cd",
     "endpoints": "af128fc0",
@@ -92,9 +92,7 @@
     "open_weight": "68934a3e",
     "release_date": "799b50a0",
     "capabilities": "ec32b5a4",
-    "deprecation_date": "61fd683f",
-    "retirement_date": "a96180df",
-    "successor": "90f6585f"
+    "retirement_date": "a96180df"
   },
   "license": "proprietary",
   "page_url": "https://developers.openai.com/api/docs/models/gpt-image-1.5",
@@ -110,7 +108,5 @@
     "reasoning": false,
     "batch": true
   },
-  "deprecation_date": "2026-06-02",
-  "retirement_date": "2026-12-01",
-  "successor": "gpt-image-2.5-sunburst"
+  "retirement_date": "2026-12-01"
 }

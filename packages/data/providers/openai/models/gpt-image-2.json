@@ -4,7 +4,7 @@
   "created_by": "openai",
   "source": "official",
   "family": "gpt-image-2",
-  "description": "GPT Image 2 is our state-of-the-art image generation model for fast, high-quality image generation and editing. It supports flexible image sizes and high-fidelity image inputs. Learn more in our image generation guide, or see the pricing page and image generation calculator for cost estimates.",
+  "description": "Status: Deprecated",
   "status": "active",
   "model_type": "image",
   "license": "proprietary",
@@ -71,7 +71,7 @@
   "_generated": {
     "name": "c2ef86d7",
     "family": "c79be345",
-    "description": "07b7a68e",
+    "description": "5344a855",
     "status": "379ac110",
     "model_type": "db8857fe",
     "license": "9186c466",
@@ -86,6 +86,6 @@
     "endpoints": "af128fc0",
     "release_date": "5029e96d"
   },
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-05",
   "release_date": "2026-04-21"
 }

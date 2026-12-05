@@ -3,10 +3,10 @@
   "name": "o4-mini-deep-research",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-05",
   "family": "o4",
-  "description": "o4-mini-deep-research is our faster, more affordable deep  research model—ideal for tackling complex, multi-step research  tasks. It can search and synthesize information from across the  internet as well as from your own data, brought in through  MCP connectors.",
-  "status": "deprecated",
+  "description": "Status: Shut down",
+  "status": "active",
   "knowledge_cutoff": "2024-06",
   "context_window": 200000,
   "max_output_tokens": 100000,
@@ -15,7 +15,7 @@
   "performance": 4,
   "reasoning": 4,
   "speed": 3,
-  "tagline": "Faster, more affordable deep research model",
+  "tagline": "Retired deep research model",
   "capabilities": {
     "streaming": true,
     "vision": true,
@@ -56,8 +56,8 @@
   "_generated": {
     "name": "c73d23c2",
     "family": "a842f941",
-    "description": "52562833",
-    "status": "2e2f74dc",
+    "description": "9aaf237e",
+    "status": "379ac110",
     "knowledge_cutoff": "b087cb52",
     "context_window": "03e6c616",
     "max_output_tokens": "14ee22ea",
@@ -66,7 +66,7 @@
     "performance": "a87ff679",
     "reasoning": "a87ff679",
     "speed": "eccbc87e",
-    "tagline": "6dd77c09",
+    "tagline": "991984ec",
     "capabilities": "0651f887",
     "modalities": "6399757e",
     "pricing": "ce78c534",
@@ -76,15 +76,11 @@
     "page_url": "2dcede25",
     "open_weight": "68934a3e",
     "release_date": "f083d14e",
-    "deprecation_date": "c48b287d",
-    "retirement_date": "26fc75d3",
-    "successor": "cadec60b"
+    "retirement_date": "26fc75d3"
   },
   "license": "proprietary",
   "page_url": "https://developers.openai.com/api/docs/models/o4-mini-deep-research",
   "open_weight": false,
   "release_date": "2025-06-26",
-  "deprecation_date": "2026-04-22",
-  "retirement_date": "2026-07-23",
-  "successor": "gpt-5.6-sol"
+  "retirement_date": "2026-07-23"
 }

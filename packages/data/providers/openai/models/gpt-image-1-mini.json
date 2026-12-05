@@ -1,16 +1,16 @@
 {
   "id": "gpt-image-1-mini",
-  "name": "GPT-Image-1 Mini",
+  "name": "GPT Image 1 mini",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-09-29",
+  "last_updated": "2026-12-05",
   "family": "gpt-image-1",
-  "description": "A cost-efficient version of GPT Image 1. It is a natively multimodal language model that accepts both text and image inputs, and produces image outputs.",
-  "status": "deprecated",
+  "description": "Status: Shut down",
+  "status": "active",
   "model_type": "image",
   "performance": 3,
   "speed": 1,
-  "tagline": "A cost-efficient version of GPT Image 1",
+  "tagline": "Retired image generation model",
   "modalities": {
     "input": ["text", "image"],
     "output": ["image"]
@@ -74,28 +74,24 @@
   "endpoints": ["batch", "image_generation", "image_edit"],
   "snapshots": ["gpt-image-1-mini"],
   "_generated": {
-    "name": "a0af4a95",
+    "name": "6bd93396",
     "family": "480da012",
-    "description": "f23850fe",
-    "status": "2e2f74dc",
+    "description": "9aaf237e",
+    "status": "379ac110",
     "model_type": "db8857fe",
     "performance": "eccbc87e",
     "speed": "c4ca4238",
-    "tagline": "0204dbdd",
+    "tagline": "9721259c",
     "modalities": "bbf9b8bb",
     "pricing": "3793d1d4",
     "endpoints": "af128fc0",
     "license": "9186c466",
     "page_url": "8f72847e",
     "open_weight": "68934a3e",
-    "deprecation_date": "61fd683f",
-    "retirement_date": "a96180df",
-    "successor": "90f6585f"
+    "retirement_date": "a96180df"
   },
   "license": "proprietary",
   "page_url": "https://developers.openai.com/api/docs/models/gpt-image-1-mini",
   "open_weight": false,
-  "deprecation_date": "2026-06-02",
-  "retirement_date": "2026-12-01",
-  "successor": "gpt-image-2.5-sunburst"
+  "retirement_date": "2026-12-01"
 }

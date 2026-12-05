@@ -3,10 +3,10 @@
   "name": "ChatGPT-4o",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-05",
   "family": "chatgpt",
-  "description": "ChatGPT-4o was a model alias for the GPT-4o snapshot used in ChatGPT. It has been deprecated and removed from the API. We recommend using GPT-6 Astra for most API integrations.",
-  "status": "deprecated",
+  "description": "Status: Shut down",
+  "status": "active",
   "knowledge_cutoff": "2023-10",
   "context_window": 128000,
   "max_output_tokens": 16384,
@@ -49,8 +49,8 @@
   "_generated": {
     "name": "bb28e3cf",
     "family": "65aec523",
-    "description": "c82eaea5",
-    "status": "2e2f74dc",
+    "description": "9aaf237e",
+    "status": "379ac110",
     "knowledge_cutoff": "ffb42dbe",
     "context_window": "34434798",
     "max_output_tokens": "c76fe1d8",
@@ -65,14 +65,10 @@
     "license": "9186c466",
     "page_url": "d7008092",
     "open_weight": "68934a3e",
-    "deprecation_date": "10547878",
-    "retirement_date": "c2ea1a8b",
-    "successor": "142d79f4"
+    "retirement_date": "c2ea1a8b"
   },
   "license": "proprietary",
   "page_url": "https://developers.openai.com/api/docs/models/chatgpt-4o-latest",
   "open_weight": false,
-  "deprecation_date": "2025-11-18",
-  "retirement_date": "2026-02-17",
-  "successor": "gpt-5.1-chat-latest"
+  "retirement_date": "2026-02-17"
 }

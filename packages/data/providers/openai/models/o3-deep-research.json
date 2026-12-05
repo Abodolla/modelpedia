@@ -3,10 +3,10 @@
   "name": "o3-deep-research",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-05",
   "family": "o3",
-  "description": "o3-deep-research is our most advanced model for deep research,  designed to tackle complex, multi-step research tasks. It can  search and synthesize information from across the internet as  well as from your own data—brought in through MCP connectors.",
-  "status": "deprecated",
+  "description": "Status: Shut down",
+  "status": "active",
   "knowledge_cutoff": "2024-06",
   "context_window": 200000,
   "max_output_tokens": 100000,
@@ -15,7 +15,7 @@
   "performance": 5,
   "reasoning": 5,
   "speed": 1,
-  "tagline": "Our most powerful deep research model",
+  "tagline": "Retired deep research model",
   "capabilities": {
     "streaming": true,
     "vision": true,
@@ -56,8 +56,8 @@
   "_generated": {
     "name": "6204a974",
     "family": "193049bc",
-    "description": "e72d3a25",
-    "status": "2e2f74dc",
+    "description": "9aaf237e",
+    "status": "379ac110",
     "knowledge_cutoff": "b087cb52",
     "context_window": "03e6c616",
     "max_output_tokens": "14ee22ea",
@@ -66,7 +66,7 @@
     "performance": "e4da3b7f",
     "reasoning": "e4da3b7f",
     "speed": "c4ca4238",
-    "tagline": "623a6a9b",
+    "tagline": "991984ec",
     "capabilities": "0651f887",
     "modalities": "6399757e",
     "pricing": "baca9e1c",
@@ -76,15 +76,11 @@
     "page_url": "16116ae1",
     "open_weight": "68934a3e",
     "release_date": "f083d14e",
-    "deprecation_date": "c48b287d",
-    "retirement_date": "26fc75d3",
-    "successor": "cadec60b"
+    "retirement_date": "26fc75d3"
   },
   "license": "proprietary",
   "page_url": "https://developers.openai.com/api/docs/models/o3-deep-research",
   "open_weight": false,
   "release_date": "2025-06-26",
-  "deprecation_date": "2026-04-22",
-  "retirement_date": "2026-07-23",
-  "successor": "gpt-5.6-sol"
+  "retirement_date": "2026-07-23"
 }

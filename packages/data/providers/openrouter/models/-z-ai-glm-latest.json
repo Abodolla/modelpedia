@@ -7,7 +7,7 @@
   "description": "This model always redirects to the latest GLM model from Z.ai.",
   "release_date": "2026-08-19",
   "context_window": 1048576,
-  "max_output_tokens": 943718,
+  "max_output_tokens": 131072,
   "model_type": "chat",
   "tagline": "This model always redirects to the latest GLM model from Z.ai.",
   "capabilities": {
@@ -17,13 +17,13 @@
     "json_mode": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image", "video"],
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.079,
-    "output": 1.4,
-    "cached_input": 0.078
+    "input": 1.2,
+    "output": 4,
+    "cached_input": 0.22
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -32,13 +32,13 @@
     "description": "23c5ed12",
     "release_date": "e97f480b",
     "context_window": "7d28a051",
-    "max_output_tokens": "7843f47e",
+    "max_output_tokens": "f7de594e",
     "model_type": "d669f408",
     "tagline": "23c5ed12",
     "capabilities": "03fbefb4",
-    "modalities": "68e53d93",
-    "pricing": "e0fe5a65",
+    "modalities": "3ad4060a",
+    "pricing": "d1fcefb7",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-10-20"
+  "last_updated": "2026-12-05"
 }

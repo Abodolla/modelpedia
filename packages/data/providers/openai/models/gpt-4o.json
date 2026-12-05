@@ -3,10 +3,10 @@
   "name": "GPT-4o",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-10-21",
+  "last_updated": "2026-12-05",
   "family": "gpt-4o",
-  "description": "GPT-4o (“o” for “omni”) is our versatile, high-intelligence flagship model. It accepts both text and image inputs, and produces text outputs (including Structured Outputs). It is the best model for most tasks, and is our most capable model outside of our o-series models.",
-  "status": "deprecated",
+  "description": "Status: Deprecated",
+  "status": "active",
   "knowledge_cutoff": "2023-10",
   "context_window": 128000,
   "max_output_tokens": 16384,
@@ -45,21 +45,6 @@
             "values": [2.5, 1.25, 10]
           }
         ]
-      },
-      {
-        "label": "Fine-tuning",
-        "unit": "",
-        "columns": ["Training", "Input", "Cached input", "Output"],
-        "rows": [
-          {
-            "label": "Standard",
-            "values": [25, 3.75, 1.875, 15]
-          },
-          {
-            "label": "Batch",
-            "values": [25, 2.225, 0.9, 12.5]
-          }
-        ]
       }
     ]
   },
@@ -82,8 +67,8 @@
   "_generated": {
     "name": "6867acdf",
     "family": "15249632",
-    "description": "3d53d7c5",
-    "status": "2e2f74dc",
+    "description": "5344a855",
+    "status": "379ac110",
     "knowledge_cutoff": "ffb42dbe",
     "context_window": "34434798",
     "max_output_tokens": "c76fe1d8",
@@ -93,22 +78,18 @@
     "tagline": "964f7a0b",
     "capabilities": "c7bd5743",
     "modalities": "6399757e",
-    "pricing": "7fdd976f",
+    "pricing": "75606018",
     "tools": "1d5a765f",
     "endpoints": "ebc03c48",
     "license": "9186c466",
     "page_url": "4d20d32d",
     "open_weight": "68934a3e",
     "release_date": "090277ab",
-    "deprecation_date": "b735ec37",
-    "retirement_date": "b3b7551d",
-    "successor": "8f1f2183"
+    "retirement_date": "b3b7551d"
   },
   "license": "proprietary",
   "page_url": "https://developers.openai.com/api/docs/models/gpt-4o",
   "open_weight": false,
   "release_date": "2024-11-20",
-  "deprecation_date": "2026-10-14",
-  "retirement_date": "2027-01-14",
-  "successor": "gpt-6-luna"
+  "retirement_date": "2027-01-14"
 }

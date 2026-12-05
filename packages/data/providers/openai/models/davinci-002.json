@@ -3,9 +3,9 @@
   "name": "davinci-002",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-10-21",
-  "description": "GPT base models can understand and generate natural language or code but are not trained with instruction following. These models are made to be replacements for our original GPT-3 base models and use the legacy Completions API. Most customers should use GPT-3.5 or GPT-4.",
-  "status": "deprecated",
+  "last_updated": "2026-12-05",
+  "description": "Status: Shut down",
+  "status": "active",
   "knowledge_cutoff": "2021-09",
   "max_output_tokens": 16384,
   "model_type": "chat",
@@ -28,21 +28,6 @@
   "pricing": {
     "tiers": [
       {
-        "label": "Fine-tuning",
-        "unit": "",
-        "columns": ["Training", "Input", "Cached input", "Output"],
-        "rows": [
-          {
-            "label": "Standard",
-            "values": [6, 12, null, 12]
-          },
-          {
-            "label": "Batch",
-            "values": [6, 6, null, 6]
-          }
-        ]
-      },
-      {
         "label": "Text tokens",
         "unit": "Per 1M tokens",
         "columns": ["Input", "Output"],
@@ -63,8 +48,8 @@
   "snapshots": ["davinci-002"],
   "_generated": {
     "name": "b6a39e85",
-    "description": "e3072c59",
-    "status": "2e2f74dc",
+    "description": "9aaf237e",
+    "status": "379ac110",
     "knowledge_cutoff": "b61a1a89",
     "max_output_tokens": "c76fe1d8",
     "model_type": "d669f408",
@@ -73,19 +58,15 @@
     "tagline": "25a45b8b",
     "capabilities": "77cb67d9",
     "modalities": "68e53d93",
-    "pricing": "891963ed",
+    "pricing": "6cebc190",
     "endpoints": "69bfe5cd",
     "license": "9186c466",
     "page_url": "2bdb5292",
     "open_weight": "68934a3e",
-    "deprecation_date": "9503bf58",
-    "retirement_date": "1ec3c8a2",
-    "successor": "d5215155"
+    "retirement_date": "1ec3c8a2"
   },
   "license": "proprietary",
   "page_url": "https://developers.openai.com/api/docs/models/davinci-002",
   "open_weight": false,
-  "deprecation_date": "2025-09-26",
-  "retirement_date": "2026-09-28",
-  "successor": "gpt-5.6-terra"
+  "retirement_date": "2026-09-28"
 }

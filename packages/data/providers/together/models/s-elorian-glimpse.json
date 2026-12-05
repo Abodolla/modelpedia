@@ -8,14 +8,14 @@
     "streaming": true
   },
   "pricing": {
-    "input": 0.15,
-    "output": 0.47
+    "input": 0.06,
+    "output": 3
   },
   "_generated": {
     "name": "de07f753",
     "page_url": "82318c7e",
     "capabilities": "0fa77dc6",
-    "pricing": "9827eff5"
+    "pricing": "4aa28dbd"
   },
-  "last_updated": "2026-10-17"
+  "last_updated": "2026-12-05"
 }

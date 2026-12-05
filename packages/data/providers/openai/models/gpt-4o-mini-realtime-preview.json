@@ -3,10 +3,10 @@
   "name": "GPT-4o Mini Realtime",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-05",
   "family": "gpt-4o",
-  "description": "This is a preview release of the GPT-4o-Mini Realtime model, capable of responding to audio and text inputs in realtime over WebRTC or a WebSocket interface.",
-  "status": "deprecated",
+  "description": "Status: Shut down",
+  "status": "active",
   "knowledge_cutoff": "2023-10",
   "context_window": 16000,
   "max_output_tokens": 4096,
@@ -60,8 +60,8 @@
   "_generated": {
     "name": "71fa0624",
     "family": "15249632",
-    "description": "3ea84001",
-    "status": "2e2f74dc",
+    "description": "9aaf237e",
+    "status": "379ac110",
     "knowledge_cutoff": "ffb42dbe",
     "context_window": "67510c89",
     "max_output_tokens": "f7efa4f8",
@@ -78,9 +78,7 @@
     "open_weight": "68934a3e",
     "tools": "f0c1dc7e",
     "release_date": "4a83ff32",
-    "deprecation_date": "792c58a8",
-    "retirement_date": "d465a48a",
-    "successor": "6da7c24c"
+    "retirement_date": "d465a48a"
   },
   "model_type": "audio",
   "license": "proprietary",
@@ -88,7 +86,5 @@
   "open_weight": false,
   "tools": ["function_calling"],
   "release_date": "2024-12-17",
-  "deprecation_date": "2025-09-15",
-  "retirement_date": "2026-05-07",
-  "successor": "gpt-realtime-mini"
+  "retirement_date": "2026-05-07"
 }

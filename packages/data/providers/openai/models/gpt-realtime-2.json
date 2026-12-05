@@ -4,7 +4,7 @@
   "created_by": "openai",
   "source": "official",
   "family": "gpt-realtime",
-  "description": "GPT-Realtime-2 is our most capable realtime voice model. It supports speech-to-speech interactions with configurable reasoning effort, stronger instruction following, and more reliable tool use for complex voice-agent workflows.",
+  "description": "Status: Deprecated",
   "status": "active",
   "knowledge_cutoff": "2024-09",
   "context_window": 128000,
@@ -80,7 +80,7 @@
   "_generated": {
     "name": "006b0c95",
     "family": "f5032d33",
-    "description": "ebc3a6c6",
+    "description": "5344a855",
     "status": "379ac110",
     "knowledge_cutoff": "b0196d6e",
     "context_window": "34434798",
@@ -101,5 +101,5 @@
     "endpoints": "c7ed7203",
     "pricing_notes": "36e7634a"
   },
-  "last_updated": "2026-09-24"
+  "last_updated": "2026-12-05"
 }

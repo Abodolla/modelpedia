@@ -3,7 +3,7 @@
   "name": "Daybreak Blue",
   "created_by": "openai",
   "source": "official",
-  "description": "This alias is deprecated, please use the latest cyber model available to you. You can apply to join the Daybreak program here.",
+  "description": "Status: Deprecated",
   "knowledge_cutoff": "2026-02",
   "context_window": 1050000,
   "max_output_tokens": 128000,
@@ -27,11 +27,11 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 4,
-    "output": 20,
-    "cached_input": 0.4,
-    "batch_input": 2,
-    "batch_output": 10,
+    "input": 5,
+    "output": 30,
+    "cached_input": 0.5,
+    "batch_input": 2.5,
+    "batch_output": 15,
     "tiers": [
       {
         "label": "Text tokens",
@@ -41,20 +41,25 @@
           "Output",
           "Cached input",
           "30m write",
-          "12h write"
+          "12h write",
+          "Cache writes"
         ],
         "rows": [
           {
             "label": "Standard",
-            "values": [4, 20, 0.4, 5, 10]
+            "values": [5, 30, 0.5, 6.25, 12.5, 6.25]
           },
           {
             "label": "Batch",
-            "values": [2, 10, 0.2, 2.5, 5]
+            "values": [2.5, 15, 0.25, 3.125, 6.25, null]
+          },
+          {
+            "label": "Flex",
+            "values": [2.5, 15, 0.25, 3.125, 6.25, null]
           },
           {
             "label": "Fast",
-            "values": [8, 40, 0.8, 10, 20]
+            "values": [10, 60, 1, 12.5, 25, null]
           }
         ]
       }
@@ -76,7 +81,7 @@
   "snapshots": ["gpt-5.6-sol"],
   "_generated": {
     "name": "bae1f014",
-    "description": "e625a689",
+    "description": "5344a855",
     "knowledge_cutoff": "911f4737",
     "context_window": "f170ebb2",
     "max_output_tokens": "34434798",
@@ -88,11 +93,11 @@
     "open_weight": "68934a3e",
     "capabilities": "15adcda2",
     "modalities": "6399757e",
-    "pricing": "063d134f",
+    "pricing": "19179b2a",
     "tools": "c3217644",
     "endpoints": "acb164ea",
     "status": "379ac110"
   },
-  "last_updated": "2026-10-21",
+  "last_updated": "2026-12-05",
   "status": "active"
 }

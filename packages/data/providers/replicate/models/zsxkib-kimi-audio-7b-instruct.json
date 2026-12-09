@@ -4,17 +4,17 @@
   "created_by": "zsxkib",
   "source": "official",
   "family": "kimi",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "audio",
   "parameters": 7,
   "page_url": "https://replicate.com/zsxkib/kimi-audio-7b-instruct",
   "_generated": {
     "name": "d37afe73",
     "family": "0740f86b",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "9f84c007",
     "parameters": "8f14e45f",
     "page_url": "e16cd3ef"
   },
-  "last_updated": "2026-12-08"
+  "last_updated": "2026-12-09"
 }

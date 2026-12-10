@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "count": 487,
+  "date": "2026-12-10",
+  "count": 486,
   "ids": [
     "-anthropic-claude-fable-latest",
     "-anthropic-claude-haiku-latest",
@@ -355,7 +355,6 @@
     "openrouter-fusion",
     "openrouter-pareto-code",
     "particle-ai-particle-1",
-    "particle-ai-particle-1-free",
     "perceptron-perceptron-mk1",
     "perceptron-perceptron-mk1.5",
     "perplexity-sonar",

@@ -12,7 +12,7 @@
   "max_input_tokens": 922000,
   "reasoning_tokens": true,
   "license": "proprietary",
-  "tagline": "Our most capable model for your hardest projects, from start to finish.",
+  "tagline": "A reasoning model for coding, computer use, and document editing.",
   "page_url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
   "open_weight": false,
   "model_type": "chat",
@@ -54,12 +54,12 @@
             "values": [8, 40, 0.4, 10, 20, 10]
           },
           {
-            "label": "Batch",
-            "values": [4, 20, 0.2, 5, 10, null]
-          },
-          {
             "label": "Fast",
             "values": [16, 80, 0.8, 20, 40, null]
+          },
+          {
+            "label": "Batch",
+            "values": [4, 20, 0.2, 5, 10, null]
           }
         ]
       }
@@ -89,15 +89,15 @@
     "max_input_tokens": "9399a9ae",
     "reasoning_tokens": "b326b506",
     "license": "9186c466",
-    "tagline": "03e6b537",
+    "tagline": "fa8238df",
     "page_url": "f81590ee",
     "open_weight": "68934a3e",
     "model_type": "d669f408",
     "capabilities": "822aa4d1",
     "modalities": "6399757e",
-    "pricing": "fb8748d4",
+    "pricing": "28d1bfe9",
     "tools": "c3217644",
     "endpoints": "ec55a017"
   },
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-11"
 }

@@ -9,7 +9,7 @@
   "model_type": "other",
   "page_url": "https://fal.run/mureka/v8/song/extend",
   "tagline": "Extends a generated song or uploaded audio from a specified timestamp using supplied lyrics, with head or tail extension depending on the selected model.",
-  "last_seen_at": "2026-10-30",
+  "last_seen_at": "2026-12-11",
   "_generated": {
     "name": "54e3e6ee",
     "description": "d42fca57",
@@ -18,7 +18,7 @@
     "model_type": "ddb0b7bc",
     "page_url": "1a3e2066",
     "tagline": "d42fca57",
-    "last_seen_at": "5f779969"
+    "last_seen_at": "d0164be5"
   },
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-11"
 }

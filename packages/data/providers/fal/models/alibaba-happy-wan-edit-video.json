@@ -1,6 +1,6 @@
 {
   "id": "alibaba/happy-wan/edit-video",
-  "name": "Happy Wan",
+  "name": "HappyWan Edit Video",
   "created_by": "alibaba",
   "source": "official",
   "description": "Happy Wan edits an existing video using text instructions and optional image, video, and audio references, producing an edited clip that follows the source length.",
@@ -14,7 +14,7 @@
   },
   "last_seen_at": "2026-12-10",
   "_generated": {
-    "name": "1aa57ead",
+    "name": "7aea1908",
     "description": "0983265e",
     "status": "379ac110",
     "release_date": "2e777828",
@@ -24,5 +24,5 @@
     "capabilities": "d3117eb0",
     "last_seen_at": "be9f3d9f"
   },
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-11"
 }

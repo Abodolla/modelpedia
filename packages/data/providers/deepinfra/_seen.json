@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "count": 220,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
@@ -94,7 +94,6 @@
     "google-veo-3.1-fast",
     "hexgrad-kokoro-82m",
     "inclusionai-ling-3.2-flash",
-    "inclusionai-lingsante-3.1-air-vl",
     "inclusionai-ming-image-0.2-design",
     "intfloat-e5-base-v2",
     "intfloat-e5-large-v2",
@@ -188,6 +187,7 @@
     "qwen-qwen3.8-27b",
     "qwen-qwen3.8-flash",
     "qwen-qwen3.8-max",
+    "qwen-qwen4-35b-a3b",
     "qwen-qwen4-max",
     "radixark-daisyrose-27b",
     "resembleai-chatterbox-multilingual",

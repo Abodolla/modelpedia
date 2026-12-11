@@ -8,15 +8,15 @@
     "streaming": true
   },
   "pricing": {
-    "input": 1.2,
-    "output": 1.25,
-    "cached_input": 1.2
+    "input": 1,
+    "output": 1,
+    "cached_input": 1
   },
   "_generated": {
     "name": "39c6844c",
     "page_url": "6255c43e",
     "capabilities": "0fa77dc6",
-    "pricing": "533c81ae"
+    "pricing": "cb03f68e"
   },
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-11"
 }

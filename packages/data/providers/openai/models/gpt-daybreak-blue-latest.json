@@ -50,16 +50,12 @@
             "values": [5, 30, 0.5, 6.25, 12.5, 6.25]
           },
           {
-            "label": "Batch",
-            "values": [2.5, 15, 0.25, 3.125, 6.25, null]
-          },
-          {
-            "label": "Flex",
-            "values": [2.5, 15, 0.25, 3.125, 6.25, null]
-          },
-          {
             "label": "Fast",
             "values": [10, 60, 1, 12.5, 25, null]
+          },
+          {
+            "label": "Batch",
+            "values": [2.5, 15, 0.25, 3.125, 6.25, null]
           }
         ]
       }
@@ -93,11 +89,11 @@
     "open_weight": "68934a3e",
     "capabilities": "15adcda2",
     "modalities": "6399757e",
-    "pricing": "19179b2a",
+    "pricing": "def4a131",
     "tools": "c3217644",
     "endpoints": "acb164ea",
     "status": "379ac110"
   },
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-11",
   "status": "active"
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "count": 64,
+  "date": "2026-12-15",
+  "count": 65,
   "ids": [
     "deepseek-prover-v2-671b",
     "deepseek-r1",
@@ -61,6 +61,7 @@
     "qwen3.8-flash-next",
     "qwen38-27b",
     "qwen38-flash-next",
+    "qwen4-35b-a3b",
     "stable-studiofreight.vercel.app",
     "voxtral-mini-3b",
     "voxtral-mini-4b-realtime",

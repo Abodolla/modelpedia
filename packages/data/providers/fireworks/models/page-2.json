@@ -9,14 +9,14 @@
   },
   "pricing": {
     "input": 1.2,
-    "output": 1.25,
+    "output": 1.2,
     "cached_input": 1.2
   },
   "_generated": {
     "name": "39c6844c",
     "page_url": "6255c43e",
     "capabilities": "0fa77dc6",
-    "pricing": "533c81ae"
+    "pricing": "48b6843c"
   },
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-15"
 }

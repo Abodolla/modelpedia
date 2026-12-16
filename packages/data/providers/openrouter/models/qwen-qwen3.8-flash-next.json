@@ -13,7 +13,8 @@
   "capabilities": {
     "structured_output": true,
     "reasoning": true,
-    "json_mode": true
+    "json_mode": true,
+    "tool_call": true
   },
   "modalities": {
     "input": ["text", "image", "video"],
@@ -33,9 +34,11 @@
     "max_output_tokens": "f4376436",
     "model_type": "d669f408",
     "tagline": "174be144",
-    "capabilities": "d53412cf",
+    "capabilities": "83495353",
     "modalities": "3ad4060a",
-    "pricing": "bd8fa987"
+    "pricing": "bd8fa987",
+    "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-16"
+  "last_updated": "2026-12-16",
+  "tools": ["function_calling"]
 }

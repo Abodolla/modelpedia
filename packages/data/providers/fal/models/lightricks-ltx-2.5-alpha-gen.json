@@ -9,7 +9,7 @@
   "model_type": "other",
   "page_url": "https://fal.run/lightricks/ltx-2.5/alpha-gen",
   "tagline": "LTX 2.5 Alpha Gen extracts frame-matched foreground mattes from existing video, preserving partial transparency in hair and soft edges.",
-  "last_seen_at": "2026-12-15",
+  "last_seen_at": "2026-12-16",
   "_generated": {
     "name": "6d1ba8d6",
     "description": "a70b837e",
@@ -18,7 +18,7 @@
     "model_type": "ddb0b7bc",
     "page_url": "4b2b75f5",
     "tagline": "f1eaad62",
-    "last_seen_at": "c9809fea"
+    "last_seen_at": "bd509c56"
   },
   "last_updated": "2026-12-16"
 }

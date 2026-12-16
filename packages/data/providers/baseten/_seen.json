@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "count": 65,
+  "date": "2026-12-16",
+  "count": 67,
   "ids": [
     "deepseek-prover-v2-671b",
     "deepseek-r1",
@@ -9,6 +9,7 @@
     "deepseek-v41-flash",
     "deepseek-v41-flash-1017",
     "deepseek-v41-flash-1017-fast",
+    "deepseek-v41-flash-1214",
     "deepseek-v41-flash-fast",
     "gemma-2-26b-a4b-it",
     "gemma-4-26b-a4b-it",
@@ -33,6 +34,7 @@
     "nemotron-3-diarization",
     "nemotron-3-embed-1b",
     "nemotron-3-embed-8b",
+    "nemotron-35-decision",
     "nemotron-35-embed",
     "nemotron-35-lightning",
     "nemotron-35-parse",

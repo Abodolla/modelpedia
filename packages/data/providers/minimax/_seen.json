@@ -1,14 +1,14 @@
 {
-  "date": "2026-08-05",
+  "date": "2026-12-17",
   "count": 8,
   "ids": [
-    "minimax-m2",
-    "minimax-m2.1",
-    "minimax-m2.1-highspeed",
-    "minimax-m2.5",
-    "minimax-m2.5-highspeed",
-    "minimax-m2.7",
-    "minimax-m2.7-highspeed",
-    "minimax-m3"
+    "minimax-h3-context-ir",
+    "minimax-h3-image-highspeed-highspeed",
+    "minimax-h3-image-standard",
+    "minimax-m3.1-flash",
+    "minimax-m4",
+    "minimax-m4-highspeed",
+    "minimax-m4-highspeed-us-hosting--by-partners-",
+    "minimax-m4-us-hosting--by-partners-"
   ]
 }

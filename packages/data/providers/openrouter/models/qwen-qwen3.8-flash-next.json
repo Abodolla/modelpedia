@@ -37,8 +37,10 @@
     "capabilities": "83495353",
     "modalities": "3ad4060a",
     "pricing": "bd8fa987",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-12-16",
-  "tools": ["function_calling"]
+  "last_updated": "2026-12-17",
+  "tools": ["function_calling"],
+  "status": "deprecated"
 }

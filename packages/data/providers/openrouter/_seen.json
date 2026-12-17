@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "count": 485,
+  "date": "2026-12-17",
+  "count": 484,
   "ids": [
     "-anthropic-claude-fable-latest",
     "-anthropic-claude-haiku-latest",
@@ -404,7 +404,6 @@
     "qwen-qwen3.8-27b-batch",
     "qwen-qwen3.8-27b-tee",
     "qwen-qwen3.8-flash",
-    "qwen-qwen3.8-flash-next",
     "qwen-qwen3.8-max-0902",
     "qwen-qwen3.8-max-0902-batch",
     "qwen-qwen3.8-max-prime",

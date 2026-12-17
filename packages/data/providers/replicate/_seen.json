@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "count": 122,
   "ids": [
     "851-labs-background-remover",
@@ -80,7 +80,6 @@
     "minimax-music-1.5",
     "minimax-music-2.5",
     "minimax-video-01",
-    "nightmareai-real-esrgan",
     "openai-gpt-4o",
     "openai-gpt-4o-mini",
     "openai-gpt-4o-transcribe",
@@ -95,6 +94,7 @@
     "pixverse-pixverse-v7",
     "prunaai-hunyuan3d-2",
     "prunaai-p-image",
+    "prunaai-p-image-2",
     "prunaai-p-image-upscale",
     "prunaai-p-video-2-pro-avatar",
     "prunaai-p-video-2-pro-reference",

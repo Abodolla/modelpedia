@@ -1,0 +1,36 @@
+{
+  "id": "minimax-m4-highspeed-us-hosting-(by-partners)",
+  "name": "MiniMax-M4-Highspeed US Hosting (by partners)",
+  "created_by": "minimax",
+  "source": "official",
+  "family": "minimax",
+  "license": "proprietary",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true
+  },
+  "pricing": {
+    "input": 2.4,
+    "output": 9.3,
+    "cached_input": 0.15
+  },
+  "open_weight": false,
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "00082fa5",
+    "family": "c85916f0",
+    "license": "9186c466",
+    "model_type": "d669f408",
+    "capabilities": "48995a4e",
+    "pricing": "f581ee0e",
+    "open_weight": "68934a3e",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-17"
+}

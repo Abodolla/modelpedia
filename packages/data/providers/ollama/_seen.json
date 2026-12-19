@@ -1,9 +1,8 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "count": 39,
   "ids": [
     "beam",
-    "bonsai-2",
     "clef",
     "clef-2",
     "deepseek-v4-pro",
@@ -33,6 +32,7 @@
     "mistral-large-4",
     "molmo3",
     "molmoweb2",
+    "muse-glimmer-1.5",
     "muse-spark-open",
     "nemotron-3-super",
     "nemotron-3-ultra",

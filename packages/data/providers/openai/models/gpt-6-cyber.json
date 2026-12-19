@@ -59,7 +59,7 @@
     "computer_use",
     "mcp"
   ],
-  "endpoints": ["chat_completions", "responses"],
+  "endpoints": ["responses"],
   "snapshots": ["gpt-6-cyber"],
   "_generated": {
     "name": "b5a71627",
@@ -79,7 +79,7 @@
     "modalities": "6399757e",
     "pricing": "25bd60bc",
     "tools": "44af6f15",
-    "endpoints": "72e91ba7"
+    "endpoints": "acb164ea"
   },
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-19"
 }

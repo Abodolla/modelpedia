@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "count": 124,
+  "date": "2026-12-20",
+  "count": 125,
   "ids": [
     "851-labs-background-remover",
     "adirik-flux-cinestill",
@@ -96,6 +96,7 @@
     "piddnad-ddcolor",
     "pixverse-pixverse-v7",
     "prunaai-hunyuan3d-2",
+    "prunaai-p-image",
     "prunaai-p-image-2",
     "prunaai-p-image-upscale",
     "prunaai-p-video-2-pro-avatar",

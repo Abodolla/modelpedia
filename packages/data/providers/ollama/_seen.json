@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "count": 39,
+  "date": "2026-12-20",
+  "count": 40,
   "ids": [
     "beam",
     "clef",
@@ -24,11 +24,12 @@
     "kimi-k3",
     "kimi-k3.1-pro",
     "medgemma2",
-    "mimo-v2.6",
     "mimo-v2.6-flash",
     "mimo-v2.6-pro",
     "minimax-m3",
     "minimax-m3.1-flash",
+    "mistral-5-flash",
+    "mistral-5-nano",
     "mistral-large-4",
     "molmo3",
     "molmoweb2",

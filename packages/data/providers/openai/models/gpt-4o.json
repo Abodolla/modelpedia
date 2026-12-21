@@ -3,7 +3,7 @@
   "name": "GPT-4o",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-21",
   "family": "gpt-4o",
   "description": "Status: Deprecated",
   "status": "deprecated",
@@ -56,13 +56,7 @@
     "code_interpreter",
     "mcp"
   ],
-  "endpoints": [
-    "chat_completions",
-    "responses",
-    "assistants",
-    "batch",
-    "fine_tuning"
-  ],
+  "endpoints": ["chat_completions", "responses", "batch", "fine_tuning"],
   "snapshots": ["gpt-4o-2024-11-20", "gpt-4o-2024-08-06", "gpt-4o-2024-05-13"],
   "_generated": {
     "name": "6867acdf",
@@ -80,7 +74,7 @@
     "modalities": "6399757e",
     "pricing": "75606018",
     "tools": "1d5a765f",
-    "endpoints": "ebc03c48",
+    "endpoints": "b36a99d3",
     "license": "9186c466",
     "page_url": "4d20d32d",
     "open_weight": "68934a3e",

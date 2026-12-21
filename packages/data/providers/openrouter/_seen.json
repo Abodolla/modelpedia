@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "count": 491,
+  "date": "2026-12-21",
+  "count": 496,
   "ids": [
     "-anthropic-claude-fable-latest",
     "-anthropic-claude-haiku-latest",
@@ -18,6 +18,7 @@
     "-moonshotai-kimi-latest",
     "-moonshotai-kimi-latest-tee",
     "-moonshotai-kimi-pro-latest",
+    "-moonshotai-kimi-pro-latest-tee",
     "-openai-gpt-astra-latest",
     "-openai-gpt-luna-latest",
     "-openai-gpt-mini-latest",
@@ -30,6 +31,7 @@
     "-z-ai-glm-flash-latest-tee",
     "-z-ai-glm-latest",
     "-z-ai-glm-latest-free",
+    "-z-ai-glm-latest-tee",
     "aion-labs-aion-2.0",
     "aion-labs-aion-3.0",
     "aion-labs-aion-3.0-mini",
@@ -243,6 +245,7 @@
     "moonshotai-kimi-k3-tee",
     "moonshotai-kimi-k3.1-pro",
     "moonshotai-kimi-k3.1-pro-batch",
+    "moonshotai-kimi-k3.1-pro-tee",
     "morph-morph-v3-fast",
     "morph-morph-v3-large",
     "morph-morph-v3-large-batch",
@@ -452,6 +455,7 @@
     "thinkingmachines-inkling-2-mini",
     "thinkingmachines-inkling-2-mini-tee",
     "thinkingmachines-inkling-2-small",
+    "thinkingmachines-inkling-2-small-tee",
     "thinkingmachines-inkling-small",
     "thinkingmachines-inkling-small-batch",
     "tngtech-deepseek-r1t2-chimera",
@@ -491,6 +495,7 @@
     "z-ai-glm-5.3-flashx-legal",
     "z-ai-glm-5.3-free",
     "z-ai-glm-5.3-prime",
+    "z-ai-glm-5.3-tee",
     "z-ai-glm-5.4",
     "z-ai-glm-5v-turbo"
   ]

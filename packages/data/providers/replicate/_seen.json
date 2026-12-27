@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "count": 122,
+  "date": "2026-12-27",
+  "count": 124,
   "ids": [
     "851-labs-background-remover",
     "adirik-flux-cinestill",
@@ -96,6 +96,7 @@
     "piddnad-ddcolor",
     "pixverse-pixverse-v7",
     "prunaai-hunyuan3d-2",
+    "prunaai-p-image",
     "prunaai-p-image-2",
     "prunaai-p-image-upscale",
     "prunaai-p-video-2-pro-avatar",
@@ -121,6 +122,7 @@
     "xai-grok-imagine-image",
     "xai-grok-imagine-video",
     "xai-grok-imagine-video-extension",
+    "yosun-fastpan2",
     "zsxkib-create-rvc-dataset",
     "zsxkib-realistic-voice-cloning",
     "zylim0702-qr_code_controlnet"

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "count": 1497,
+  "date": "2026-12-28",
+  "count": 1502,
   "ids": [
     "alibaba-abot-world-0",
     "alibaba-happy-horse-image-to-video",
@@ -1337,6 +1337,11 @@
     "mureka-v9.5-generate-song",
     "mureka-v9.5-generate-soundtrack",
     "mureka-v9.5-song-remix",
+    "mureka-v9.6-generate-instrumental",
+    "mureka-v9.6-generate-instrumental-stream",
+    "mureka-v9.6-generate-song",
+    "mureka-v9.6-generate-song-stream",
+    "mureka-v9.6-stream",
     "nvidia-nemotron-3-5-super-text",
     "nvidia-nemotron-3-5-super-video",
     "nvidia-nemotron-3-5-super-vision",

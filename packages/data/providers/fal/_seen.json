@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "count": 1497,
+  "date": "2026-12-30",
+  "count": 1502,
   "ids": [
     "alibaba-abot-world-0",
     "alibaba-happy-horse-image-to-video",
@@ -30,6 +30,8 @@
     "alibaba-qwen-audio-3.1-tts-plus",
     "alibaba-qwen-image-3-edit",
     "alibaba-qwen-image-3-text-to-image",
+    "alibaba-qwen-image-3.5-edit",
+    "alibaba-qwen-image-3.5-text-to-image",
     "alibaba-wan-3.0-image-to-video",
     "alibaba-wan-3.0-prime-image-to-video",
     "alibaba-wan-3.0-prime-reference-to-video",
@@ -1421,6 +1423,9 @@
     "speridlabs-iris360-dev",
     "speridlabs-iris360-dev-fast",
     "speridlabs-iris360-pro",
+    "speridlabs-mundus-dev",
+    "speridlabs-mundus-dev-fast",
+    "speridlabs-mundus-pro",
     "tbc-mischief-1-image-to-video",
     "tbc-mischief-mischief-1-image-to-video",
     "tbc-mischief-mischief-2-image-to-video",

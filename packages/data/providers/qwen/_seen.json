@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "count": 197,
+  "date": "2026-12-30",
+  "count": 198,
   "ids": [
     "cosyvoice-v2",
     "cosyvoice-v3-flash",
@@ -46,6 +46,7 @@
     "qwen-image-2.1-turbo",
     "qwen-image-3.0",
     "qwen-image-3.0-pro",
+    "qwen-image-3.5",
     "qwen-image-edit",
     "qwen-image-edit-max",
     "qwen-image-edit-plus",

@@ -1,0 +1,32 @@
+{
+  "id": "kimi-k3.2-flash",
+  "name": "kimi-k3.2-flash",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "kimi-k3.2",
+  "release_date": "2026-12-22",
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/kimi-k3.2-flash",
+  "open_weight": true,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "627a54e1",
+    "family": "4ec9c6f3",
+    "release_date": "dbb4a24b",
+    "license": "6327aaea",
+    "page_url": "27f86b2f",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-31"
+}

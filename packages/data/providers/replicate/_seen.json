@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "count": 125,
   "ids": [
     "851-labs-background-remover",
     "adirik-flux-cinestill",
     "alibaba-happyhorse-1.0",
     "alibaba-happywan",
+    "alibaba-qwen-image-3.5",
     "alibaba-wan-3",
     "andreasjansson-clip-features",
     "appmeloncreator-platmoji-beta",
@@ -102,7 +103,6 @@
     "prunaai-p-video-2-pro-lipsync",
     "recraft-ai-recraft-creative-upscale",
     "recraft-ai-recraft-crisp-upscale",
-    "recraft-ai-recraft-v4-styles-svg",
     "replicate-train-rvc-model",
     "runwayml-gen4-image",
     "schananas-grounded_sam",

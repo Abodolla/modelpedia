@@ -11,10 +11,13 @@
   "model_type": "chat",
   "capabilities": {
     "streaming": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "_generated": {
@@ -25,8 +28,16 @@
     "page_url": "27f86b2f",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "9c665f5d",
-    "modalities": "68e53d93"
+    "capabilities": "eb23afc7",
+    "modalities": "6399757e",
+    "description": "3f8a4e51",
+    "reasoning_tokens": "b326b506",
+    "tagline": "3f8a4e51",
+    "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-31"
+  "last_updated": "2027-01-01",
+  "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.",
+  "reasoning_tokens": true,
+  "tagline": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.",
+  "tools": ["function_calling"]
 }

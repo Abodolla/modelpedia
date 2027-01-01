@@ -31,7 +31,9 @@
     "model_type": "764cb3de",
     "tagline": "e0dbd99a",
     "capabilities": "91e36286",
-    "modalities": "6399757e"
+    "modalities": "6399757e",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-12-18"
+  "last_updated": "2027-01-01",
+  "status": "deprecated"
 }

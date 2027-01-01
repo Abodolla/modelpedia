@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-31",
-  "count": 42,
+  "date": "2027-01-01",
+  "count": 43,
   "ids": [
     "beam",
+    "bonsai-2",
     "clef",
     "clef-2",
     "deepseek-v4-pro",
     "deepseek-v4.1-flash",
-    "embeddinggemma-biomed",
+    "embeddinggemma-2",
     "ergo",
-    "flint-1.1",
     "gemma4",
     "glm-5.2",
     "glm-5.3",
@@ -43,6 +43,7 @@
     "nemotron-3.5-lightning",
     "nemotron-3.5-super",
     "qwen3.8",
-    "qwen4"
+    "qwen4",
+    "ripple-preview"
   ]
 }
